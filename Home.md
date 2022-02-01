@@ -1,1 +1,4 @@
 Welcome to the Mr.Devil wiki!
+VCBV,MGFDGF.R
+
+GFHGJKLLIJKUYTREWDFGHFJGKHL
